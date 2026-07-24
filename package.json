@@ -50,7 +50,7 @@
     "@web-scrobbler/eslint-config": "4.0.0",
     "@web-scrobbler/stylelint-config": "2.0.0",
     "archiver": "7.0.1",
-    "canvas": "3.2.0",
+    "canvas": "3.2.3",
     "chokidar": "4.0.3",
     "eslint": "9.35.0",
     "eslint-plugin-jsdoc": "59.0.2",
